@@ -8,7 +8,7 @@
       "Weapon_Mace_Crude",
       "Rubble_Stone"
     ],
-    "MaxHealth": 61,
+    "MaxHealth": 1200,
     "IsMemory": true,
     "MemoriesCategory": "Trork",
     "_InteractionVars": {
