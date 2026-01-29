@@ -1,0 +1,113 @@
+{
+  "Parent": "Outlander",
+  "AnimationSets": {
+    "Hurt": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Damage/Default/Hurt.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "SoundEventId": "SFX_Outlander_Hurt"
+        },
+        {
+          "Animation": "Characters/Animations/Damage/Default/Hurt2.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "SoundEventId": "SFX_Outlander_Hurt"
+        },
+        {
+          "Animation": "Characters/Animations/Damage/Default/Hurt3.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "SoundEventId": "SFX_Outlander_Hurt"
+        },
+        {
+          "Animation": "Characters/Animations/Damage/Default/Hurt4.blockyanim",
+          "BlendingDuration": 0.1,
+          "Looping": false,
+          "SoundEventId": "SFX_Outlander_Hurt"
+        }
+      ]
+    },
+    "Alerted": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Idle.blockyanim",
+          "Looping": false,
+          "Speed": 1.2
+        }
+      ]
+    },
+    "IdleYawn": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Idle.blockyanim",
+          "Looping": false,
+          "Speed": 0.8
+        }
+      ]
+    },
+    "Wake": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Idle.blockyanim",
+          "Looping": false,
+          "Speed": 1.0
+        }
+      ]
+    },
+    "WakeRain": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Idle.blockyanim",
+          "Looping": false,
+          "Speed": 1.0
+        }
+      ]
+    },
+    "Kneel": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Crouch.blockyanim",
+          "Speed": 0.5
+        }
+      ]
+    },
+    "Eat": {
+      "Animations": [
+        {
+          "Animation": "Characters/Animations/Default/Idle.blockyanim",
+          "Speed": 0.6
+        }
+      ]
+    }
+  },
+  "Model": "NPC/Intelligent/CloudRimGiant/Models/Giant.blockymodel",
+  "Texture": "NPC/Intelligent/CloudRimGiant/Models/Model_Textures/GiantTexturesColored.png",
+  "Icon": "Icons/ModelsGenerated/CloudRimGiant.png",
+  "IconProperties": {
+    "Scale": 0.2,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      4,
+      -121
+    ]
+  },
+  "DefaultAttachments": [
+    {
+      "Model": "NPC/Intelligent/Trork/Models/Attachments/Eyebrows/Eyebrows.blockymodel",
+      "Texture": "NPC/Intelligent/Trork/Models/Attachments/Eyebrows/Eyebrows_Textures/Black.png",
+      "GradientSet": "Hair"
+    },
+    {
+      "Model": "Characters/Haircuts/RaiderMohawk.blockymodel",
+      "Texture": "Characters/Haircuts/RaiderMohawk_Greyscale.png",
+      "GradientSet": "Hair"
+    }
+  ],
+  "Phobia": "None"
+}

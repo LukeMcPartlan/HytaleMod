@@ -1,0 +1,20 @@
+{
+    "Group": "Skelly",
+    "Name": "CloudRim Giant",
+    "Version": "1.0.0",
+    "Description": "A giant NPC that launches you into the sky",
+    "Authors": [
+      {
+        "Name": "Skelly",
+        "Email": "lukemcp45@gmail.com",
+        "Url": "https://github.com/LukeMcPartlan"
+      }
+    ],
+    "Website": "https://github.com/LukeMcPartlan",
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "LoadBefore": {},
+    "DisabledByDefault": false,
+    "IncludesAssetPack": false,
+    "SubPlugins": []
+  }
