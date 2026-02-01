@@ -1,16 +1,42 @@
 {
   "Type": "Variant",
   "Reference": "Template_Trork_Melee",
+
+"MotionControllerList": [
+    {
+      "Type": "Walk",
+      "MaxWalkSpeed": 0.000001,
+
+      "Gravity": 10,
+      "RunThreshold": 20,
+      "MaxFallSpeed": 15,
+      "MaxRotationSpeed": 0.000000000001,
+      "Acceleration": 10
+    }
+  ],
+
+  
   "Modify": {
     "Appearance": "CloudRimGiant",
+    "AttackSequence": "Component_Instruction_Attack_Sequence_CloudRimGiant",
     "DropList": "Drop_Trork_Mauler",
     "Weapons": [
       "Weapon_Mace_Crude",
       "Rubble_Stone"
     ],
+"AlertedRange": 60,
+   "LeashDistance": 40,
+    "ViewRange": 40,
+    "MaxSpeed": 4,
     "MaxHealth": 1200,
+    "CombatRelativeTurnSpeed": 0.000000000001,
+    "AttackDistance": 6,
+    "RelativeChaseSpeed": 1,
+
+
     "IsMemory": true,
-    "MemoriesCategory": "Trork",
+    "MemoriesCategory": "Mythic",
+    
     "_InteractionVars": {
       "Melee_Damage": {
         "Interactions": [
@@ -31,7 +57,7 @@
   },
   "Parameters": {
     "NameTranslationKey": {
-      "Value": "server.npcRoles.Trork_Mauler.name",
+      "Value": "server.npcRoles.CloudRimGiant.name",
       "Description": "Translation key for NPC name display"
     }
   }

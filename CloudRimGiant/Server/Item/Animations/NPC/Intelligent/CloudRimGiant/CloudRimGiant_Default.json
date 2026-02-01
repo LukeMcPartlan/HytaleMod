@@ -1,0 +1,51 @@
+{
+    "Animations": {
+      "GiantStomp": {
+        "ThirdPerson": "NPC/Intelligent/Outlander_Brute/Animations/Attacks/Ground_Slam.blockyanim",
+        "ThirdPersonMoving": "NPC/Intelligent/Outlander_Brute/Animations/Attacks/Ground_Slam_Moving.blockyanim",
+        "Speed": 0.5,
+        "Looping": false
+      },
+      "GroundSlam": {
+        "ThirdPerson": "NPC/Intelligent/Outlander_Brute/Animations/Attacks/Stomp.blockyanim",
+        "ThirdPersonMoving": "NPC/Intelligent/Outlander_Brute/Animations/Attacks/Stomp.blockyanim",
+        "Speed": 0.25,
+        "Looping": false
+      }
+    },
+    "Camera": {
+      "Pitch": {
+        "AngleRange": {
+          "Max": 45,
+          "Min": -15
+        },
+        "TargetNodes": [
+          "Head"
+        ]
+      },
+      "Yaw": {
+        "AngleRange": {
+          "Max": 15,
+          "Min": -15
+        },
+        "TargetNodes": [
+          "Head"
+        ]
+      }
+    },
+    "WiggleWeights": {
+      "Pitch": 2,
+      "PitchDeceleration": 0.1,
+      "Roll": 0.1,
+      "RollDeceleration": 0.1,
+      "X": 3,
+      "XDeceleration": 0.1,
+      "Y": 0.1,
+      "YDeceleration": 0.1,
+      "Z": 0.1,
+      "ZDeceleration": 0.1
+    }
+  }
+
+
+  

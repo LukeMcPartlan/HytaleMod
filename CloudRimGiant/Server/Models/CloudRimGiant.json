@@ -128,7 +128,8 @@
   },
   "Model": "NPC/Intelligent/CloudRimGiant/Models/Giant.blockymodel",
   "Texture": "NPC/Intelligent/CloudRimGiant/Models/Model_Textures/GiantTexturesColored.png",
-  "Icon": "Icons/ModelsGenerated/CloudRimGiant.png",
+  "MinScale": 4,
+  "MaxScale": 3,
   "IconProperties": {
     "Scale": 0.2,
     "Rotation": [
