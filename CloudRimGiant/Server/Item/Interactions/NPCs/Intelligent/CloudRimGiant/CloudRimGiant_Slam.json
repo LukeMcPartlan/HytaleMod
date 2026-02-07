@@ -2,7 +2,7 @@
     "Type": "Simple",
     "Effects": {
       "ItemPlayerAnimationsId": "CloudRimGiant_Default",
-      "ItemAnimationId": "GiantStomp"
+      "ItemAnimationId": "GroundSlam"
     },
     "$Comment": "Prepare Delay",
     "RunTime": 1.5,
@@ -24,7 +24,7 @@
                 "ExtendBottom": 1.5,
                 "StartDistance": 0.75,
                 "EndDistance": 8,
-                "Length": 105,
+                "Length": 200,
                 "RollOffset": -75,
                 "YawStartOffset": -45
               },
@@ -34,7 +34,7 @@
                     "Type": "Replace",
                     "DefaultValue": {
                       "Interactions": [
-                        "NPC_Attack_Melee_Damage"
+                        "CloudRimGiant_Slam_Damage"
                       ]
                     },
                     "Var": "Melee_Damage"
@@ -54,9 +54,9 @@
             {
               "Type": "Simple",
               "$Comment": "Length of Effect",
-              "RunTime": 0.333,
+              "RunTime": 0.2,
               "Effects": {
-                "WorldSoundEventId": "SFX_Light_Melee_T2_Swing"
+                "WorldSoundEventId": "SFX_NPC_Unarmed_Swing"
               }
             }
           ]

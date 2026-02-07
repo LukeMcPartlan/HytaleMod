@@ -19,7 +19,7 @@
   "Modify": {
     "Appearance": "CloudRimGiant",
     "AttackSequence": "Component_Instruction_Attack_Sequence_CloudRimGiant",
-    "DropList": "Drop_Trork_Mauler",
+    "DropList": "Drop_CloudRimGiant",
     "Weapons": [
       "Weapon_Mace_Crude",
       "Rubble_Stone"
@@ -28,7 +28,7 @@
    "LeashDistance": 40,
     "ViewRange": 40,
     "MaxSpeed": 4,
-    "MaxHealth": 1200,
+    "MaxHealth": 400,
     "CombatRelativeTurnSpeed": 0.000000000001,
     "AttackDistance": 6,
     "RelativeChaseSpeed": 1,
@@ -44,12 +44,22 @@
             "Parent": "NPC_Attack_Melee_Damage",
             "DamageCalculator": {
               "BaseDamage": {
-                "Physical": 23
+                "Physical": 100
+              }
+            },
+            "DamageEffects": {
+              "Knockback": {
+                "Force": 1,
+                "RelativeX": 0,
+                "RelativeZ": -1,
+                "VelocityY": 100,
+                "VelocityType": "Set"
               }
             }
           }
         ]
       }
+      
     },
     "NameTranslationKey": {
       "Compute": "NameTranslationKey"

@@ -1,12 +1,12 @@
 {
     "Animations": {
-      "GiantStomp": {
+      "GroundSlam": {
         "ThirdPerson": "NPC/Intelligent/Outlander_Brute/Animations/Attacks/Ground_Slam.blockyanim",
         "ThirdPersonMoving": "NPC/Intelligent/Outlander_Brute/Animations/Attacks/Ground_Slam_Moving.blockyanim",
         "Speed": 0.5,
         "Looping": false
       },
-      "GroundSlam": {
+      "GiantStomp": {
         "ThirdPerson": "NPC/Intelligent/Outlander_Brute/Animations/Attacks/Stomp.blockyanim",
         "ThirdPersonMoving": "NPC/Intelligent/Outlander_Brute/Animations/Attacks/Stomp.blockyanim",
         "Speed": 0.25,

@@ -179,30 +179,30 @@
                       "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                       "shape": {
                         "type": "box",
-                        "offset": {"x": 0, "y": 29, "z": -2},
+                        "offset": {"x": 0, "y": 25.5, "z": -2},
                         "stretch": {"x": 1, "y": 1.25, "z": 1},
                         "settings": {
                           "isPiece": false,
-                          "size": {"x": 30, "y": 28, "z": 28}
+                          "size": {"x": 30, "y": 31, "z": 28}
                         },
                         "textureLayout": {
                           "back": {
-                            "offset": {"x": 86, "y": 28},
+                            "offset": {"x": 86, "y": 30},
                             "mirror": {"x": false, "y": false},
                             "angle": 0
                           },
                           "right": {
-                            "offset": {"x": 58, "y": 28},
+                            "offset": {"x": 58, "y": 30},
                             "mirror": {"x": false, "y": false},
                             "angle": 0
                           },
                           "front": {
-                            "offset": {"x": 28, "y": 28},
+                            "offset": {"x": 28, "y": 30},
                             "mirror": {"x": false, "y": false},
                             "angle": 0
                           },
                           "left": {
-                            "offset": {"x": 0, "y": 28},
+                            "offset": {"x": 0, "y": 30},
                             "mirror": {"x": false, "y": false},
                             "angle": 0
                           },
@@ -226,7 +226,7 @@
                         {
                           "id": "6",
                           "name": "L-Eyelid",
-                          "position": {"x": -8.5, "y": 0.5, "z": 14.9},
+                          "position": {"x": -8.5, "y": 4, "z": 14.9},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "quad",
@@ -253,7 +253,7 @@
                         {
                           "id": "7",
                           "name": "R-Eyelid",
-                          "position": {"x": 8.5, "y": -13.5, "z": 26.9},
+                          "position": {"x": 8.5, "y": -10, "z": 26.9},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "quad",
@@ -280,7 +280,7 @@
                         {
                           "id": "8",
                           "name": "R-Eyelid-Bot",
-                          "position": {"x": 8, "y": -6, "z": 14.8},
+                          "position": {"x": 8, "y": -2.5, "z": 14.8},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "quad",
@@ -307,7 +307,7 @@
                         {
                           "id": "9",
                           "name": "L-Eyelid-Bot",
-                          "position": {"x": -8, "y": -4, "z": 6.8},
+                          "position": {"x": -8, "y": -0.5, "z": 6.8},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "quad",
@@ -334,7 +334,7 @@
                         {
                           "id": "10",
                           "name": "L-Eyebrow-Attachment",
-                          "position": {"x": 8, "y": -6, "z": 18},
+                          "position": {"x": 8, "y": -2.5, "z": 18},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "none",
@@ -353,7 +353,7 @@
                         {
                           "id": "11",
                           "name": "R-Eyebrow-Attachment",
-                          "position": {"x": -8, "y": -6, "z": 18},
+                          "position": {"x": -8, "y": -2.5, "z": 18},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "none",
@@ -372,7 +372,7 @@
                         {
                           "id": "12",
                           "name": "R-Eye-Attachment",
-                          "position": {"x": -7.5, "y": -2.8, "z": 13.5},
+                          "position": {"x": -7.5, "y": 0.7, "z": 13.5},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "none",
@@ -391,7 +391,7 @@
                         {
                           "id": "13",
                           "name": "L-Eye-Attachment",
-                          "position": {"x": 7.5, "y": -2.8, "z": 13.5},
+                          "position": {"x": 7.5, "y": 0.7, "z": 13.5},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "none",
@@ -410,7 +410,7 @@
                         {
                           "id": "14",
                           "name": "Mouth-Attachment",
-                          "position": {"x": 0, "y": -17, "z": 14.112},
+                          "position": {"x": 0, "y": -13.5, "z": 14.112},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "none",
@@ -429,7 +429,7 @@
                         {
                           "id": "15",
                           "name": "R-Ear-Attachment",
-                          "position": {"x": -15, "y": 0, "z": 3},
+                          "position": {"x": -15, "y": 3.5, "z": 3},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "none",
@@ -448,7 +448,7 @@
                         {
                           "id": "16",
                           "name": "L-Ear-Attachment",
-                          "position": {"x": 15, "y": 2, "z": 3},
+                          "position": {"x": 15, "y": 5.5, "z": 3},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "none",
@@ -467,15 +467,15 @@
                         {
                           "id": "17",
                           "name": "Jaw",
-                          "position": {"x": 0, "y": -25.5, "z": 10.5},
+                          "position": {"x": 0, "y": -22, "z": 10.5},
                           "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                           "shape": {
                             "type": "box",
-                            "offset": {"x": 0, "y": 4, "z": 0},
+                            "offset": {"x": 0, "y": 4.5, "z": 0},
                             "stretch": {"x": 1, "y": 1.25, "z": 1},
                             "settings": {
                               "isPiece": false,
-                              "size": {"x": 25, "y": 7, "z": 8}
+                              "size": {"x": 25, "y": 8, "z": 8}
                             },
                             "textureLayout": {
                               "back": {
@@ -543,11 +543,11 @@
                           "orientation": {"x": 0.00266, "y": -0.06099, "z": -0.04354, "w": 0.99718},
                           "shape": {
                             "type": "box",
-                            "offset": {"x": -5, "y": -13, "z": 0},
+                            "offset": {"x": -3.5, "y": -13, "z": 2.5},
                             "stretch": {"x": 1, "y": 1, "z": 1},
                             "settings": {
                               "isPiece": false,
-                              "size": {"x": 19, "y": 34, "z": 29}
+                              "size": {"x": 16, "y": 34, "z": 24}
                             },
                             "textureLayout": {
                               "back": {
@@ -566,12 +566,12 @@
                                 "angle": 0
                               },
                               "left": {
-                                "offset": {"x": 158, "y": 84},
+                                "offset": {"x": 163, "y": 84},
                                 "mirror": {"x": false, "y": false},
                                 "angle": 0
                               },
                               "top": {
-                                "offset": {"x": 130, "y": 56},
+                                "offset": {"x": 130, "y": 61},
                                 "mirror": {"x": false, "y": false},
                                 "angle": 0
                               },
@@ -590,15 +590,15 @@
                             {
                               "id": "20",
                               "name": "R-Forearm",
-                              "position": {"x": 1, "y": -13, "z": 0},
+                              "position": {"x": -0.5, "y": -13, "z": -2.5},
                               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                               "shape": {
                                 "type": "box",
-                                "offset": {"x": -1, "y": -13, "z": 0},
+                                "offset": {"x": 0.5, "y": -13, "z": 2},
                                 "stretch": {"x": 0.89071, "y": 1, "z": 0.83357},
                                 "settings": {
                                   "isPiece": false,
-                                  "size": {"x": 19, "y": 34, "z": 29}
+                                  "size": {"x": 16, "y": 34, "z": 25}
                                 },
                                 "textureLayout": {
                                   "back": {
@@ -617,12 +617,12 @@
                                     "angle": 0
                                   },
                                   "left": {
-                                    "offset": {"x": 187, "y": 118},
+                                    "offset": {"x": 183, "y": 118},
                                     "mirror": {"x": true, "y": false},
                                     "angle": 0
                                   },
                                   "top": {
-                                    "offset": {"x": 130, "y": 56},
+                                    "offset": {"x": 130, "y": 60},
                                     "mirror": {"x": false, "y": false},
                                     "angle": 0
                                   },
@@ -641,15 +641,15 @@
                                 {
                                   "id": "21",
                                   "name": "R-Hand",
-                                  "position": {"x": 1, "y": -15, "z": 0},
+                                  "position": {"x": -0.5, "y": -15, "z": -2},
                                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                                   "shape": {
                                     "type": "box",
-                                    "offset": {"x": -1, "y": -10, "z": 0},
+                                    "offset": {"x": 0.5, "y": -10, "z": 2},
                                     "stretch": {"x": 1, "y": 1, "z": 1},
                                     "settings": {
                                       "isPiece": false,
-                                      "size": {"x": 23, "y": 26, "z": 29}
+                                      "size": {"x": 20, "y": 26, "z": 25}
                                     },
                                     "textureLayout": {
                                       "back": {
@@ -668,19 +668,19 @@
                                         "angle": 0
                                       },
                                       "left": {
-                                        "offset": {"x": 245, "y": 177},
+                                        "offset": {"x": 241, "y": 177},
                                         "mirror": {"x": true, "y": false},
                                         "angle": 0
                                       },
                                       "top": {
-                                        "offset": {"x": 216, "y": 152},
-                                        "mirror": {"x": false, "y": false},
-                                        "angle": 90
+                                        "offset": {"x": 212, "y": 155},
+                                        "mirror": {"x": true, "y": true},
+                                        "angle": 270
                                       },
                                       "bottom": {
-                                        "offset": {"x": 187, "y": 152},
-                                        "mirror": {"x": false, "y": false},
-                                        "angle": 90
+                                        "offset": {"x": 187, "y": 155},
+                                        "mirror": {"x": true, "y": true},
+                                        "angle": 270
                                       }
                                     },
                                     "unwrapMode": "custom",
@@ -692,7 +692,7 @@
                                     {
                                       "id": "22",
                                       "name": "L-Attachment",
-                                      "position": {"x": 65, "y": -14, "z": 0},
+                                      "position": {"x": 63.5, "y": -14, "z": -2},
                                       "orientation": {"x": 0.70711, "y": 0, "z": 0, "w": 0.70711},
                                       "shape": {
                                         "type": "none",
@@ -715,7 +715,7 @@
                             {
                               "id": "23",
                               "name": "Shoulder_Muscle",
-                              "position": {"x": 2, "y": 13, "z": 0},
+                              "position": {"x": 0.5, "y": 13, "z": -2.5},
                               "orientation": {"x": 0, "y": 0, "z": 0.17365, "w": 0.98481},
                               "shape": {
                                 "type": "none",
@@ -738,11 +738,11 @@
                                   "orientation": {"x": 0, "y": 0, "z": -0.08716, "w": 0.99619},
                                   "shape": {
                                     "type": "box",
-                                    "offset": {"x": -1, "y": 0, "z": 0},
+                                    "offset": {"x": 1, "y": 0, "z": 1.5},
                                     "stretch": {"x": 1, "y": 1, "z": 1.15},
                                     "settings": {
                                       "isPiece": false,
-                                      "size": {"x": 26, "y": 22, "z": 29},
+                                      "size": {"x": 22, "y": 22, "z": 26},
                                       "isStaticBox": true
                                     },
                                     "textureLayout": {
@@ -762,14 +762,14 @@
                                         "angle": 0
                                       },
                                       "left": {
-                                        "offset": {"x": 158, "y": 78},
+                                        "offset": {"x": 161, "y": 78},
                                         "mirror": {"x": false, "y": false},
                                         "angle": 0
                                       },
                                       "top": {
-                                        "offset": {"x": 158, "y": 78},
-                                        "mirror": {"x": true, "y": true},
-                                        "angle": 90
+                                        "offset": {"x": 161, "y": 74},
+                                        "mirror": {"x": false, "y": false},
+                                        "angle": 270
                                       },
                                       "bottom": {
                                         "offset": {"x": 205, "y": 29},
@@ -815,11 +815,11 @@
                           "orientation": {"x": 0.00266, "y": 0.06099, "z": 0.04354, "w": 0.99718},
                           "shape": {
                             "type": "box",
-                            "offset": {"x": 1.5, "y": -13, "z": 0},
+                            "offset": {"x": 0, "y": -13, "z": 3.5},
                             "stretch": {"x": 1, "y": 1, "z": 1},
                             "settings": {
                               "isPiece": false,
-                              "size": {"x": 19, "y": 34, "z": 29}
+                              "size": {"x": 16, "y": 34, "z": 22}
                             },
                             "textureLayout": {
                               "back": {
@@ -838,7 +838,7 @@
                                 "angle": 0
                               },
                               "left": {
-                                "offset": {"x": 317, "y": 23},
+                                "offset": {"x": 212, "y": 89},
                                 "mirror": {"x": false, "y": false},
                                 "angle": 0
                               },
@@ -857,15 +857,15 @@
                             {
                               "id": "27",
                               "name": "L-Forearm",
-                              "position": {"x": 2.5, "y": -13, "z": 0},
+                              "position": {"x": 4, "y": -13, "z": -3.5},
                               "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                               "shape": {
                                 "type": "box",
-                                "offset": {"x": -2.5, "y": -13, "z": 0},
+                                "offset": {"x": -4, "y": -13, "z": 3.5},
                                 "stretch": {"x": 0.8907, "y": 1, "z": 0.8336},
                                 "settings": {
                                   "isPiece": false,
-                                  "size": {"x": 19, "y": 34, "z": 29}
+                                  "size": {"x": 16, "y": 34, "z": 22}
                                 },
                                 "textureLayout": {
                                   "back": {
@@ -884,17 +884,17 @@
                                     "angle": 0
                                   },
                                   "left": {
-                                    "offset": {"x": 208, "y": 118},
+                                    "offset": {"x": 215, "y": 118},
                                     "mirror": {"x": false, "y": false},
                                     "angle": 0
                                   },
                                   "top": {
-                                    "offset": {"x": 387, "y": 171},
+                                    "offset": {"x": 384, "y": 164},
                                     "mirror": {"x": false, "y": false},
                                     "angle": 180
                                   },
                                   "bottom": {
-                                    "offset": {"x": 311, "y": 192},
+                                    "offset": {"x": 308, "y": 192},
                                     "mirror": {"x": false, "y": false},
                                     "angle": 180
                                   }
@@ -908,15 +908,15 @@
                                 {
                                   "id": "28",
                                   "name": "L-Hand",
-                                  "position": {"x": 2.5, "y": -19, "z": 0},
+                                  "position": {"x": 4, "y": -19, "z": -3.5},
                                   "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
                                   "shape": {
                                     "type": "box",
-                                    "offset": {"x": -1, "y": -6, "z": 0},
+                                    "offset": {"x": -3, "y": -6, "z": 3},
                                     "stretch": {"x": -1, "y": 1, "z": 1},
                                     "settings": {
                                       "isPiece": false,
-                                      "size": {"x": 23, "y": 26, "z": 29}
+                                      "size": {"x": 19, "y": 26, "z": 23}
                                     },
                                     "textureLayout": {
                                       "back": {
@@ -935,19 +935,19 @@
                                         "angle": 0
                                       },
                                       "left": {
-                                        "offset": {"x": 245, "y": 177},
+                                        "offset": {"x": 239, "y": 177},
                                         "mirror": {"x": true, "y": false},
                                         "angle": 0
                                       },
                                       "top": {
-                                        "offset": {"x": 216, "y": 152},
-                                        "mirror": {"x": false, "y": false},
-                                        "angle": 90
+                                        "offset": {"x": 210, "y": 156},
+                                        "mirror": {"x": true, "y": true},
+                                        "angle": 270
                                       },
                                       "bottom": {
-                                        "offset": {"x": 187, "y": 152},
-                                        "mirror": {"x": false, "y": false},
-                                        "angle": 90
+                                        "offset": {"x": 187, "y": 156},
+                                        "mirror": {"x": true, "y": true},
+                                        "angle": 270
                                       }
                                     },
                                     "unwrapMode": "custom",
@@ -959,7 +959,7 @@
                                     {
                                       "id": "29",
                                       "name": "L-Thumb",
-                                      "position": {"x": -10, "y": 0, "z": 15},
+                                      "position": {"x": -8, "y": 0, "z": 12},
                                       "orientation": {"x": 0.09151, "y": 0.3415, "z": -0.52452, "w": 0.77452},
                                       "shape": {
                                         "type": "none",
@@ -1041,7 +1041,7 @@
                                     {
                                       "id": "33",
                                       "name": "L-Finger-Back",
-                                      "position": {"x": 4, "y": -16, "z": -11},
+                                      "position": {"x": 6, "y": -16, "z": -14},
                                       "orientation": {"x": 0.04324, "y": 0.0057, "z": -0.1304, "w": 0.9905},
                                       "shape": {
                                         "type": "none",
@@ -1123,7 +1123,7 @@
                                     {
                                       "id": "37",
                                       "name": "L-Finger-Mid",
-                                      "position": {"x": 4, "y": -16, "z": 11},
+                                      "position": {"x": 6, "y": -16, "z": 8},
                                       "orientation": {"x": -0.04324, "y": -0.0057, "z": -0.1304, "w": 0.9905},
                                       "shape": {
                                         "type": "none",
@@ -1205,7 +1205,7 @@
                                     {
                                       "id": "41",
                                       "name": "R-Attachment",
-                                      "position": {"x": 0, "y": 0, "z": 0},
+                                      "position": {"x": 2, "y": 0, "z": -3},
                                       "orientation": {"x": 0.70711, "y": 0, "z": 0, "w": 0.70711},
                                       "shape": {
                                         "type": "none",
@@ -1226,7 +1226,7 @@
                                 {
                                   "id": "42",
                                   "name": "L-Forearm-Wart2",
-                                  "position": {"x": 14, "y": -11, "z": 6},
+                                  "position": {"x": 15.5, "y": -11, "z": 2.5},
                                   "orientation": {"x": -0.15849, "y": 0.09151, "z": -0.23796, "w": 0.95388},
                                   "shape": {
                                     "type": "none",
@@ -1245,7 +1245,7 @@
                                 {
                                   "id": "43",
                                   "name": "L-Forearm-Wart",
-                                  "position": {"x": 13, "y": -11, "z": -6},
+                                  "position": {"x": 14.5, "y": -11, "z": -9.5},
                                   "orientation": {"x": -0.94838, "y": -0.08639, "z": -0.17869, "w": 0.24733},
                                   "shape": {
                                     "type": "none",
@@ -1266,7 +1266,7 @@
                             {
                               "id": "44",
                               "name": "Shoulder_Muscle",
-                              "position": {"x": 1.5, "y": 13, "z": -0.001},
+                              "position": {"x": 3, "y": 13, "z": -3.501},
                               "orientation": {"x": 0, "y": 0, "z": -0.17365, "w": 0.98481},
                               "shape": {
                                 "type": "none",
@@ -1289,11 +1289,11 @@
                                   "orientation": {"x": 0, "y": 0, "z": 0.04362, "w": 0.99905},
                                   "shape": {
                                     "type": "box",
-                                    "offset": {"x": -2, "y": 0, "z": 0},
+                                    "offset": {"x": -3.5, "y": 0, "z": 3.5},
                                     "stretch": {"x": -1, "y": 1, "z": 1.15},
                                     "settings": {
                                       "isPiece": false,
-                                      "size": {"x": 24, "y": 22, "z": 29},
+                                      "size": {"x": 21, "y": 22, "z": 22},
                                       "isStaticBox": true
                                     },
                                     "textureLayout": {
@@ -1313,14 +1313,14 @@
                                         "angle": 0
                                       },
                                       "left": {
-                                        "offset": {"x": 158, "y": 78},
+                                        "offset": {"x": 165, "y": 78},
                                         "mirror": {"x": false, "y": false},
                                         "angle": 0
                                       },
                                       "top": {
-                                        "offset": {"x": 158, "y": 78},
-                                        "mirror": {"x": true, "y": true},
-                                        "angle": 90
+                                        "offset": {"x": 165, "y": 75},
+                                        "mirror": {"x": false, "y": false},
+                                        "angle": 270
                                       },
                                       "bottom": {
                                         "offset": {"x": 205, "y": 29},
@@ -1347,11 +1347,11 @@
                       "orientation": {"x": 0.13053, "y": 0, "z": 0, "w": 0.99144},
                       "shape": {
                         "type": "box",
-                        "offset": {"x": 0, "y": 7, "z": 0},
+                        "offset": {"x": 0, "y": 4.5, "z": 0},
                         "stretch": {"x": 1.12006, "y": 1.20311, "z": 1.27506},
                         "settings": {
                           "isPiece": false,
-                          "size": {"x": 27, "y": 13, "z": 28}
+                          "size": {"x": 27, "y": 8, "z": 28}
                         },
                         "textureLayout": {
                           "back": {
@@ -1365,7 +1365,7 @@
                             "angle": 0
                           },
                           "front": {
-                            "offset": {"x": 51, "y": 108},
+                            "offset": {"x": 51, "y": 103},
                             "mirror": {"x": false, "y": false},
                             "angle": 180
                           },
@@ -1482,8 +1482,8 @@
                       },
                       "bottom": {
                         "offset": {"x": 128, "y": 57},
-                        "mirror": {"x": false, "y": false},
-                        "angle": 90
+                        "mirror": {"x": true, "y": true},
+                        "angle": 270
                       }
                     },
                     "unwrapMode": "custom",
@@ -1518,8 +1518,8 @@
                           },
                           "front": {
                             "offset": {"x": 287, "y": 93},
-                            "mirror": {"x": false, "y": false},
-                            "angle": 270
+                            "mirror": {"x": true, "y": true},
+                            "angle": 90
                           },
                           "left": {
                             "offset": {"x": 251, "y": 93},
@@ -1528,8 +1528,8 @@
                           },
                           "top": {
                             "offset": {"x": 251, "y": 93},
-                            "mirror": {"x": false, "y": false},
-                            "angle": 270
+                            "mirror": {"x": true, "y": true},
+                            "angle": 90
                           },
                           "bottom": {
                             "offset": {"x": 287, "y": 135},
@@ -1667,8 +1667,8 @@
                       },
                       "bottom": {
                         "offset": {"x": 128, "y": 57},
-                        "mirror": {"x": false, "y": false},
-                        "angle": 90
+                        "mirror": {"x": true, "y": true},
+                        "angle": 270
                       }
                     },
                     "unwrapMode": "custom",
@@ -1703,8 +1703,8 @@
                           },
                           "front": {
                             "offset": {"x": 287, "y": 93},
-                            "mirror": {"x": false, "y": false},
-                            "angle": 270
+                            "mirror": {"x": true, "y": true},
+                            "angle": 90
                           },
                           "left": {
                             "offset": {"x": 251, "y": 93},
@@ -1713,8 +1713,8 @@
                           },
                           "top": {
                             "offset": {"x": 251, "y": 93},
-                            "mirror": {"x": false, "y": false},
-                            "angle": 270
+                            "mirror": {"x": true, "y": true},
+                            "angle": 90
                           },
                           "bottom": {
                             "offset": {"x": 287, "y": 135},

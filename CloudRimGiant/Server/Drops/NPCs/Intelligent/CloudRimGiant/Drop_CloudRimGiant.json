@@ -1,0 +1,23 @@
+{
+    "Container": {
+      "Type": "Multiple",
+      "Containers": [
+        {
+          "Type": "Choice",
+          "Weight": 100,
+          "Containers": [
+            {
+              "Type": "Single",
+              "Item": {
+                "ItemId": "Ingredient_Bar_Mithril",
+                "QuantityMin": 2,
+                "QuantityMax": 4
+              }
+            }
+          ]
+        }
+        
+       
+      ]
+    }
+  }
